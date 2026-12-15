@@ -1,7 +1,7 @@
 
 # University Student Management System
 
-*An academic team project developed for a software development assessment at the University of Technology Sydney (UTS).*
+*An academic team project developed for 32555 Fundamentals of Software Development at the University of Technology Sydney (UTS).*
 
 ## Project Overview
 
